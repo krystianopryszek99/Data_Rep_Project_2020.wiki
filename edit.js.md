@@ -1,0 +1,1 @@
+Edit.js is a class where you bind the events and submit when completing a edit to your order 
